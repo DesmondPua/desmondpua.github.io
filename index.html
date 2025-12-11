@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-ENG">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ST RESOURCES INDUSTRIES SDN BHD</title>
+  <meta name="description" content="Processing and Trading Various Tape, Foams, Films and Packaging Materials" />
+  <style>
+    /* 简约风全局样式 */
+    :root{--bg:#ffffff;--muted:#727272;--accent:#0b5fff;--maxw:1100px}
+    *{box-sizing:border-box}
+    body{font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:#111; background:var(--bg);}    
+    a{color:inherit; text-decoration:none}
+    .container{max-width:var(--maxw); margin:0 auto; padding:28px}
+
+    header{padding:18px 0}
+    .brand{display:flex; align-items:center; gap:14px}
+    .logo{width:56px; height:56px; border-radius:8px; background:#f2f4f8; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--accent)}
+    nav{margin-left:auto}
+    .nav{display:flex; gap:18px; align-items:center}
+
+    /* Hero */
+    .hero{display:grid; grid-template-columns:1fr; gap:18px; align-items:center; padding:18px 0}
+    .hero h1{font-size:28px; margin:0}
+    .hero p.lead{color:var(--muted); margin:8px 0 0}
+    .cta{margin-top:18px; display:flex; gap:12px}
+    .btn{padding:10px 16px; border-radius:8px; border:1px solid rgba(0,0,0,0.06); background:#fff; cursor:pointer}
+    .btn.primary{background:var(--accent); color:#fff; border:none}
+
+    /* Banner image */
+    .banner{width:100%; height:220px; object-fit:cover; border-radius:10px; background:#f5f7fb; margin-bottom:14px}
+
+    /* Grid sections */
+    .grid{display:grid; grid-template-columns: repeat(3,1fr); gap:18px}
+    .card{padding:18px; border-radius:10px; background:#f9fafb}
+    .muted{color:var(--muted)}
+
+    /* About + contact */
+    .two-col{display:grid; grid-template-columns:1fr 320px; gap:24px}
+    .contact-card{padding:18px; border-radius:10px; background:#f9fafb}
+
+    footer{padding:24px 0; color:var(--muted); font-size:14px}
+
+    /* responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .two-col{grid-template-columns:1fr}
+      .nav{display:none}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns:1fr}
+      .hero h1{font-size:22px}
+      .banner{height:160px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header style="display:flex; align-items:center; gap:20px">
+      <div class="brand">
+        <div class="logo">ST</div>
+        <div>
+          <div style="font-weight:700">ST RESOURCES INDUSTRIES SDN BHD</div>
+          <div class="muted" style="font-size:13px">Processing and Trading Various Tape, Foams, Films and Packaging Materials</div>
+        </div>
+      </div>
+      <nav>
+        <div class="nav">
+          <a href="#about">About Us</a>
+          <a href="#products">Product And Service</a>
+          <a href="#cases">Our Milestones</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="banner.jpg" alt="ST RESOURCES INDUSTRIES SDN BHD - banner" class="banner" />
+        <div>
+          <h1>Trading of Tapes, Foams & Films</h1>
+          <p class="lead">Our company focuses on the precision processing and trading of a wide range of tapes, foams, films, and packaging materials, providing customized solutions for industrial and commercial applications.</p>
+          <div class="cta">
+            <a class="btn primary" href="#contact">Contact Us</a>
+            <a class="btn" href="#products">Products</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="products">
+        <h2 style="margin-bottom:12px">Products & Services</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Industrial Tape</h3>
+            <p class="muted">Our tape series includes double-sided tape, cloth tape, and acrylic adhesive tape, offering strong adhesion and excellent durability for various industrial applications.
+We support customized widths, materials, and specifications to meet your specific project requirements.
+Suitable for manufacturing, packaging, electronics assembly, automotive use, and general industrial bonding.</p>
+          </div>
+          <div class="card">
+            <h3>Functional Foam Products</h3>
+            <p class="muted">We provide anti-vibration, sound-insulation, and cushioning foam materials, along with precision cutting and die-cutting processing services.</p>
+          </div>
+          <div class="card">
+            <h3>PE Packaging Film</h3>
+            <p class="muted">We also supply various packaging films, including stretch film and shrink film, suitable for protective wrapping and industrial packaging. It also designed for reliable protection during warehouse storage and transportation..</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" style="margin-top:28px">
+        <h2>About Us</h2>
+        <div class="two-col" style="margin-top:12px">
+          <div>
+            <p class="muted">ST RESOURCES INDUSTRIES SDN BHD is founded in 2011.
+Its has been converting and trading for a comprehensive range of plastic industrial packaging products. After years of development, we are proud to produce these industrial packaging products in house to enhance our competitiveness on quality, flexibility cost and delivery. Throughout the years, we have been offering innovative high quality products, good customer service and on time delivery to our customers and business associates.
+</p>
+
+            <h3 style="margin-top:18px">Why Choose Us</h3>
+            <ul class="muted">
+              <li>Comprehensive Product Range</li>
+              <li>Reliable Quality Control</li>                    
+              <li>Competitive Pricing</li>          
+              <li>Professional Technical Support</li>
+              <li>Fast Production & Stable Supply</li>
+            </ul>
+          </div>
+
+          <aside class="contact-card">
+            <strong>Contact Us</strong>
+            <p class="muted" style="margin-top:8px">Email : <a href="mailto:cs@st-resources.com">cs@st-resources.com</a></p>
+            <p class="muted">Tel: +60 12-718 9322</p>
+            <p class="muted">Address : No 26, Jalan Cenderai 25, Kawasan Perindustrian Kota Putri, 81750 Masai, Johor, Malaysia.</p>
+            <div style="margin-top:12px">
+              <a class="btn" href="mailto:cs@st-resources.com">Send Email</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="cases" style="margin-top:28px">
+        <h2>Partner Case Studies</h2>
+        <div class="grid" style="margin-top:12px">
+          <div class="card">
+            <h4>Electronics Manufacturing Packaging Solutions</h4>
+            <p class="muted">We provide protective packaging solutions for electronics manufacturing, including functional foam, protective films, stretch film, and bubble wrap. Our materials offer reliable protection against shock, dust, and surface damage, with customizable sizes and precision cutting to fit various electronic components.</p>
+          </div>
+          <div class="card">
+            <h4>Logistics & Warehouse Protection</h4>
+            <p class="muted">We offer reliable protection solutions for logistics and warehouse operations, including stretch film, bubble wrap, and protective films. Our materials help prevent damage during handling, storage, and transportation while improving packaging efficiency.</p>
+          </div>
+          <div class="card">
+            <h4>Customized Foam Components</h4>
+            <p class="muted">We provide custom die-cut foam parts for home appliances and precision equipment, designed to meet specific assembly requirements. Our foam components offer reliable cushioning, sealing, and protection, with customizable materials, thicknesses, and shapes to ensure perfect fit and performance.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:28px">
+        <h2>Contact Us</h2>
+        <div style="margin-top:12px">
+          <!-- 简单联系表单（说明：GitHub Pages 不支持后端，表单使用 mailto 或第三方表单服务） -->
+          <form action="mailto:cs@st-resources.com" method="post" enctype="text/plain" style="display:grid; gap:8px; max-width:640px">
+            <input name="name" placeholder="Name" style="padding:10px; border-radius:6px; border:1px solid #e6e9ef" />
+            <input name="company" placeholder="Company" style="padding:10px; border-radius:6px; border:1px solid #e6e9ef" />
+            <input name="email" placeholder="Email" style="padding:10px; border-radius:6px; border:1px solid #e6e9ef" />
+            <textarea name="message" rows="5" placeholder="Message" style="padding:10px; border-radius:6px; border:1px solid #e6e9ef"></textarea>
+            <div style="display:flex; gap:10px">
+              <button class="btn primary" type="submit">Sumbit</button>
+              <button class="btn" type="reset">Clear</button>
+            </div>
+          </form>
+
+          <p class="muted" style="margin-top:10px">Hint: If direct form submission is not available, you may use directly email to <a href="mailto:cs@st-resources.com">cs@st-resources.com</a> </p>
+        </div>
+      </section>
+    </main>
+
+    <footer style="margin-top:38px">
+      <div class="muted">© <span id="year"></span> ST RESOURCES INDUSTRIES SDN BHD — All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    // 自动设置年份
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
